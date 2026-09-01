@@ -11,9 +11,9 @@ public class A5_Reverse_Every_char_of_Word_but_keep_the_OrderofSentence {
 
 		@Test
 		public void reverse_Word_in_Sentence_Order() {
-			String input1 = "Hello World from Pune";
+			String sentence = "Hello World from Pune";
 
-			String[] words = input1.split(" "); // Splits based on Spaces
+			String[] words = sentence.split(" "); // Splits based on Spaces
 			StringBuilder Result = new StringBuilder();
 
 			for (int i = 0; i < words.length; i++) {

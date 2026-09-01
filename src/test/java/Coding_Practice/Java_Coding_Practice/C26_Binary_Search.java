@@ -14,14 +14,15 @@ public class C26_Binary_Search {
 		Arrays.sort(arr);
 		
 		System.out.println(Arrays.toString(arr));
-		int l = 0;
-		int h = arr.length - 1;
+		
+		int low = 0;
+		int high = arr.length - 1;
 
 		
 		int result = -1;
 
-		while (l <= h) {
-			int mid = (l + h) / 2;
+		while (low <= high) {
+			int mid = (low + high) / 2;
 
 			if (num == arr[mid]) {
 				
@@ -30,15 +31,15 @@ public class C26_Binary_Search {
 			}
 
 			else if (num < arr[mid]) {
-				l = l;
+				low = low;
 
-				h = mid - 1;
+				high = mid - 1;
 
 			}
 
 			else {
-				h = h;
-				l = mid + 1;
+				high = high;
+				low = mid + 1;
 
 			}
 

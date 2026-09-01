@@ -4,7 +4,7 @@ public class C27_Convert_SecondCharacter_to_UpperCase {
 
 	public static void main(String[] args) {
 
-		String input = "my name is Bhushan";
+		String input = "my name is a Bhushan";
 
 		StringBuilder result = new StringBuilder();
 

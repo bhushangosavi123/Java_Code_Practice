@@ -40,9 +40,12 @@ public class C21_Reverse_Only_Letters_In_String {
 		}
 
 		// String result = new String(array);
-		System.out.println("Output: " + new String(array));
+		System.out.println("Output: " + new String(array));  //To print character array use this
 
-		System.out.println("Output: " + Arrays.toString(array));
+		System.out.println("Output: " + Arrays.toString(array)); //To print numeric array or Character array use this
+		
+		
+		
 	}
 
 }
