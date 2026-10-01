@@ -18,6 +18,15 @@ public class D34_Remove_whitespaces_from_String {
 		
 		System.out.println("*****************");
 		
+		
+		
+		
+		
+		
+		
+		
+		
+		
 		//Using StringBuilder without Inbuilt
 		
 		StringBuilder sb = new StringBuilder();

@@ -35,25 +35,34 @@ public class D38_Find_common_elements_or_intersection_between_two_arrays {
 
 		// Method 2: Without Using HashSet
 
-		int[] arr3 = { 1, 2, 3, 4, 5 ,5};
+		int[] arr3 = { 1, 2, 3, 4, 5, 5 };
 		int[] arr4 = { 3, 4, 5, 6, 7 };
-		
-		
-		  System.out.print("Common Elements: ");
-		for(int i = 0;i<arr3.length;i++)
-		{
-			for(int j= 0;j<arr4.length;j++)
-			{
-				
-				if(arr3[i]==arr4[j])
-				{
+
+		System.out.print("Common Elements: ");
+		for (int i = 0; i < arr3.length; i++) {
+			for (int j = 0; j < arr4.length; j++) {
+
+				if (arr3[i] == arr4[j]) {
 					System.out.print(arr3[i] + " ");
-					
+
 				}
 			}
 		}
 		System.out.println();
 
+		
+		//Using Enhanced for loop
+		System.out.println("****************************");
+		for (int a : arr3) {
+			for (int b : arr4) {
+				if (a == b) {
+
+					System.out.println("Common values between arrays are : " + b);
+				}
+
+			}
+
+		}
 	}
 
 }

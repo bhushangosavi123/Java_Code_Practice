@@ -25,8 +25,12 @@ public class D40_Triangle_Patterns_with_Star {
 		
 		*/
 
-		for (int i = 1; i <= 5; i++) {
-			for (int j = 1; j <= i; j++) {
+		int n = 5; // Number of rows
+		for (int i = 1; i <= n; i++) 
+		{
+			for (int j = 1; j <= i; j++) 
+			{
+
 				System.out.print("*");
 			}
 			System.out.println();

@@ -4,8 +4,7 @@ public class D32_Fibonacci_Series_Program {
 
 	public static void main(String[] args) {
 
-		// The Fibonacci series is a sequence where each number is the sum of the
-		// previous two numbers.
+		// The Fibonacci series is a sequence where each number is the sum of the previous two numbers.
 		// Example: 0 1 1 2 3 5 8 13 21 34
 
 		int n = 10; // Number of terms
@@ -16,7 +15,7 @@ public class D32_Fibonacci_Series_Program {
 
 		System.out.print("Fibonacci Series: ");
 
-		for (int i = 1; i <= n; i++) {
+		for (int i = 0; i < n; i++) {
 
 			System.out.print(first + " ");
 

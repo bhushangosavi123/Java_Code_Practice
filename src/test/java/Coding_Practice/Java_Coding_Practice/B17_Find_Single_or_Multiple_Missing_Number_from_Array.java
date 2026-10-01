@@ -35,6 +35,7 @@ public class B17_Find_Single_or_Multiple_Missing_Number_from_Array {
 
 	
 	//Find Multiple missing numbers 
+	@Test
 	public void multiplemissingnumber_from_array() {
 		int[] arr = { 1, 2, 4, 6, 7, 9 }; // Example array
 

@@ -1,37 +1,57 @@
 package Coding_Practice.Java_Coding_Practice.Java_Coding_Practice;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
+import java.util.*;
 
-public class Practice{
+public class Practice {
+
 	
-	public static void main (String[] args)
-	{
+	public static void main(String[] args) {
+
+		List<String> results = Arrays.asList(
+				"Login:PASS",
+				"Search:FAIL",
+				"Login:PASS",
+				"Payment:FAIL",
+				"Search:PASS",
+				"Login:FAIL",
+				"Payment:PASS",
+				"Search:FAIL"
+				);
+		Map<String, Integer> totalMap = new HashMap<>();
+		Map<String, Integer> passMap = new HashMap<>();
+		Map<String, Integer> failMap = new HashMap<>();
 		
-		String input = "my name is a Bhushan";
+		for (String s : results) {
 		
-		String[] arr = input.split(" ");
+		String[] arr = s.split(":");
+		String test = arr[0];
+		String status = arr[1];
 		
+		totalMap.put(test,
+		totalMap.getOrDefault(test, 0) + 1);
 		
-		StringBuilder sb = new StringBuilder();
-		for(String word : arr)
-		{
-			
-			if(word.length() >=2)
-			{
-				
-				word = word.substring(0,1) + Character.toUpperCase(word.charAt(1)) + word.substring(2);
-				
-				
-			}
-			
-			sb.append(word).append(" ").toString();
-			
+		if ("PASS".equals(status)) {
+		passMap.put(test,
+		passMap.getOrDefault(test, 0) + 1);
+		} else {
+		failMap.put(test,
+		failMap.getOrDefault(test, 0) + 1);
+		}
 		}
 		
-		System.out.println(sb);
-}}
+		for (String test : totalMap.keySet()) {
+		
+		int total = totalMap.get(test);
+		int pass = passMap.getOrDefault(test, 0);
+		int fail = failMap.getOrDefault(test, 0);
+	
+		double failurePercent =
+		(fail * 100.0) / total;
+	
+		System.out.printf(
+		"%-8s Total: %d Pass: %d Fail: %d Failure%%: %.2f%n",
+		test, total, pass, fail, failurePercent);
+		}
+		}
+	
+}

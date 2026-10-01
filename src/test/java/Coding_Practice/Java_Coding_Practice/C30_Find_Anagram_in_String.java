@@ -7,9 +7,7 @@ import java.util.Arrays;
 
 import org.testng.annotations.Test;
 
-/**
- * 
- */
+
 public class C30_Find_Anagram_in_String {
 	
 	@Test

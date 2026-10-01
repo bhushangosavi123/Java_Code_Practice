@@ -1,6 +1,6 @@
 package Coding_Practice.Java_Coding_Practice;
 
-public class ToggleCase_ConvertStringchar_UppertoLower {
+public class E46_ToggleCase_ConvertStringchar_UppertoLower {
 
 	public static void main(String[] args) {
 	// TODO Auto-generated method stub

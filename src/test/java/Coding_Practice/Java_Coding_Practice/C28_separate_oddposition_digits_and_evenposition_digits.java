@@ -42,9 +42,11 @@ public class C28_separate_oddposition_digits_and_evenposition_digits {
 
 		for (int i = 0; i < str.length(); i++) {
 
-			if ((i +1) % 2 == 0) { // Even position
+			if ((i +1) % 2 == 0) { 
+				// Even position
 				even.append(str.charAt(i));
-			} else { // Odd position
+			} else { 	
+				// Odd position
 				odd.append(str.charAt(i));
 			}
 		}

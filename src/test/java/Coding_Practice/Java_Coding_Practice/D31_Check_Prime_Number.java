@@ -6,7 +6,7 @@ public class D31_Check_Prime_Number {
 		// TODO Auto-generated method stub
 		
 		
-		int number = 23;
+		int number = -6;
 		
 		boolean isprime = true;
 		

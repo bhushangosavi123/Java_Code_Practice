@@ -1,6 +1,6 @@
 package Coding_Practice.Java_Coding_Practice;
 
-public class Remove_SpecialCharacters_from_String {
+public class E47_Remove_SpecialCharacters_from_String {
 
 	public static void main(String[] args) {
 
