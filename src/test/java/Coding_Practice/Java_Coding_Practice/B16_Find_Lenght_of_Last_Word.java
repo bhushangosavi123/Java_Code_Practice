@@ -20,6 +20,7 @@ public class B16_Find_Lenght_of_Last_Word {
 		for (int i = chararray.length - 1; i >= 0; i--) {
 
 			if (chararray[i] !=' ') {
+				
 				count++;
 				//count = count + 1;
 			}

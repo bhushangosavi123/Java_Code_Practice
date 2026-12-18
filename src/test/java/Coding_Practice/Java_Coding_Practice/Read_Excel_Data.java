@@ -29,7 +29,6 @@ public class Read_Excel_Data {
 		XSSFSheet sheet = workbook.getSheet("TimeTable");
 		
 		
-		
 		XSSFRow row2 = sheet.getRow(2);
 		
 		XSSFCell cell = row2.getCell(2);
@@ -54,11 +53,12 @@ public class Read_Excel_Data {
 		for(int i =1;i<=rowcount;i++)
 		{
 			XSSFRow row = sheet1.getRow(i);
-			String Testtype = row.getCell(1).getStringCellValue();
-			String Testdata1 = row.getCell(2).getStringCellValue();
-			String Testdata2 = row.getCell(3).getStringCellValue();
+			String TaskTime = row.getCell(1).getStringCellValue();
+			String Task = row.getCell(2).getStringCellValue();
+			String TotalTime = row.getCell(3).getStringCellValue();
 			
-			System.out.println(Testtype + " : "+ Testdata1 + " : " +Testdata2);
+			System.out.println("TaskTime" + " : "+ "Task" + " : " +" TotalTime");
+			System.out.println(TaskTime + " : "+ Task + " : " +TotalTime);
 			
 		}
 		

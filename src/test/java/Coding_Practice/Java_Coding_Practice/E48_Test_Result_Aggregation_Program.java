@@ -36,6 +36,8 @@ public class E48_Test_Result_Aggregation_Program {
 		if ("PASS".equals(status)) {
 		passMap.put(test,
 		passMap.getOrDefault(test, 0) + 1);
+		
+		
 		} else {
 		failMap.put(test,
 		failMap.getOrDefault(test, 0) + 1);

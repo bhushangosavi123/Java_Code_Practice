@@ -36,8 +36,12 @@ public class A3_Reverse_An_Integer {
 	public void reverseInt() 
 	{
 		
-		String intiger = "-123456789";
-		String reversedValue = new StringBuilder(intiger).reverse().toString();
+		int intiger = -123456789;
+		
+		String input = Integer.toString(intiger);
+		String input1 = String.valueOf(intiger);
+		
+		String reversedValue = new StringBuilder(input).reverse().toString();
 		System.out.println(reversedValue);
 		
 	
@@ -50,7 +54,10 @@ public class A3_Reverse_An_Integer {
 		@Test
 		public void reverseInteger() {
 
-			String input = "1234567";
+			int num = -1234567;
+			
+			String input = Integer.toString(num);
+			String input1 = String.valueOf(num);
 			
 			String reverse = "";
 

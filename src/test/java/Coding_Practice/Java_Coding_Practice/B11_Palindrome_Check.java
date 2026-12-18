@@ -41,7 +41,7 @@ public class B11_Palindrome_Check {
 
 		String rvs = "";
 
-		for (int i = inp.length() - 1; i >= 0; i--) {
+		for(int i = inp.length() - 1; i >= 0; i--) {
 
 			rvs = rvs + inp.charAt(i);
 		}
@@ -56,4 +56,30 @@ public class B11_Palindrome_Check {
 		}
 	}
 
+	@Test
+	public void PalindromeCheckAndReturnCount() {
+
+		// identify palindrome texts, return the count
+		String inp = "Hello Madam, Good Noon. I am coming from level 2 to cover your radar";
+
+		String input = inp.replaceAll("[^a-zA-Z0-9 ]", "");
+
+		String[] arr = input.split(" ");
+
+		int count = 0;
+		for (String word : arr) {
+			String rev = new StringBuilder(word).reverse().toString();
+
+			if (word.equalsIgnoreCase(rev)) {
+				count++;
+				System.out.print("word is - " + word + " : " + count);
+				System.out.println();
+
+			}
+
+		}
+		
+		System.out.println("Total Count : " + count);
+
+	}
 }

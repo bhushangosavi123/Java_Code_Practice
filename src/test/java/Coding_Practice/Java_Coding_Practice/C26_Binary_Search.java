@@ -21,7 +21,7 @@ public class C26_Binary_Search {
 		
 		int result = -1;
 
-		while (low <= high) {
+		while (low < high) {
 			int mid = (low + high) / 2;
 
 			if (num == arr[mid]) {

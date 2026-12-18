@@ -1,57 +1,26 @@
 package Coding_Practice.Java_Coding_Practice.Java_Coding_Practice;
 
+import java.time.LocalDate;
+import java.time.Month;
+import java.time.format.DateTimeFormatter;
 import java.util.*;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 public class Practice {
 
-	
 	public static void main(String[] args) {
 
-		List<String> results = Arrays.asList(
-				"Login:PASS",
-				"Search:FAIL",
-				"Login:PASS",
-				"Payment:FAIL",
-				"Search:PASS",
-				"Login:FAIL",
-				"Payment:PASS",
-				"Search:FAIL"
-				);
-		Map<String, Integer> totalMap = new HashMap<>();
-		Map<String, Integer> passMap = new HashMap<>();
-		Map<String, Integer> failMap = new HashMap<>();
+		String inp = "raje@eev";
 		
-		for (String s : results) {
+		int ind = inp.indexOf("@");
 		
-		String[] arr = s.split(":");
-		String test = arr[0];
-		String status = arr[1];
+		String first = inp.substring(0,ind);
+		String second = inp.substring(ind + 1);
 		
-		totalMap.put(test,
-		totalMap.getOrDefault(test, 0) + 1);
-		
-		if ("PASS".equals(status)) {
-		passMap.put(test,
-		passMap.getOrDefault(test, 0) + 1);
-		} else {
-		failMap.put(test,
-		failMap.getOrDefault(test, 0) + 1);
-		}
-		}
-		
-		for (String test : totalMap.keySet()) {
-		
-		int total = totalMap.get(test);
-		int pass = passMap.getOrDefault(test, 0);
-		int fail = failMap.getOrDefault(test, 0);
+		String word = new StringBuilder(first).reverse().toString() + "@" + second;
 	
-		double failurePercent =
-		(fail * 100.0) / total;
-	
-		System.out.printf(
-		"%-8s Total: %d Pass: %d Fail: %d Failure%%: %.2f%n",
-		test, total, pass, fail, failurePercent);
-		}
-		}
-	
+		System.out.println(word);
+	}
+
 }

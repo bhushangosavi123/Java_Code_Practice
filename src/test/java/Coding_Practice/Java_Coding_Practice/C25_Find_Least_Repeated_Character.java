@@ -7,7 +7,7 @@ public class C25_Find_Least_Repeated_Character {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
-		String input = "aaabbbcdde";
+		String input = "aaabbbcccccddddddee";
 
 		// convert string into array
 		char[] charlist = input.toCharArray();

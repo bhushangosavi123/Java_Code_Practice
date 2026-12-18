@@ -29,7 +29,7 @@ public class E47_Remove_SpecialCharacters_from_String {
 			char ch = str1.charAt(i);
 
 			if (Character.isLetterOrDigit(ch)) {
-
+			
 				result1.append(ch);
 
 			}

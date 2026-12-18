@@ -38,23 +38,23 @@ public class B14_Find_Largestand_Smallest_Element_In_Array {
 	}
 	
 	@Test
-	public void samllestandlargest()
+	public void samllest_and_largest()
 	{
 		int[] arr2 = { 1, 34, 6, 2, 78, 34, 94 };
 
 		int smallest = Integer.MAX_VALUE;
 		int Largest = Integer.MIN_VALUE;
 		
-		for(int ab : arr2)
+		for(int a : arr2)
 		{
-			if(ab<smallest)
+			if(a<smallest)
 			{
-				smallest = ab;
+				smallest = a;
 			}
 			
-			else if(ab>Largest)
+			if(a>Largest)
 			{
-				Largest = ab;
+				Largest = a;
 			}
 			
 		}

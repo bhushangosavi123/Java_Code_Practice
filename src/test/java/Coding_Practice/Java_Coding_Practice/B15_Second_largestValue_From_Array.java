@@ -28,7 +28,7 @@ public class B15_Second_largestValue_From_Array {
 
 	@Test
 	public static void second_Largest_Number_withoutSOrt() {
-		int[] Array = { 1, 3, 5, 88, 88, 4, 99, 99, 3, 4 };
+		int[] Array = { 1, 3, 5, 88, 88, 74, 99, 99, 3, 4 };
 
 		// int[] Array = { 5, 15, 12,9,13};
 

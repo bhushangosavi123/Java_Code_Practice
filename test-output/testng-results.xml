@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-09-28T11:27:57 IST" name="Default suite" finished-at="2026-09-28T11:27:57 IST" duration-ms="49">
+  <suite started-at="2026-11-26T21:18:30 IST" name="Default suite" finished-at="2026-11-26T21:18:30 IST" duration-ms="39">
     <groups>
     </groups>
-    <test started-at="2026-09-28T11:27:57 IST" name="Default test" finished-at="2026-09-28T11:27:57 IST" duration-ms="49">
-      <class name="Coding_Practice.Java_Coding_Practice.A2_Reverse_The_String">
-        <test-method signature="reverse_use_stringbuilder()[pri:0, instance:Coding_Practice.Java_Coding_Practice.A2_Reverse_The_String@6069db50]" started-at="2026-09-28T11:27:57 IST" name="reverse_use_stringbuilder" finished-at="2026-09-28T11:27:57 IST" duration-ms="7" status="PASS">
+    <test started-at="2026-11-26T21:18:30 IST" name="Default test" finished-at="2026-11-26T21:18:30 IST" duration-ms="39">
+      <class name="Coding_Practice.Java_Coding_Practice.F52_Count_of_Vowels_in_String">
+        <test-method signature="count_occuerences_of_vowels()[pri:0, instance:Coding_Practice.Java_Coding_Practice.F52_Count_of_Vowels_in_String@9597028]" started-at="2026-11-26T21:18:30 IST" name="count_occuerences_of_vowels" finished-at="2026-11-26T21:18:30 IST" duration-ms="9" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- reverse_use_stringbuilder -->
-      </class> <!-- Coding_Practice.Java_Coding_Practice.A2_Reverse_The_String -->
+        </test-method> <!-- count_occuerences_of_vowels -->
+      </class> <!-- Coding_Practice.Java_Coding_Practice.F52_Count_of_Vowels_in_String -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Coding_Practice.Java_Coding_Practice.Read_Excel_Data">
+      <class name="Coding_Practice.Java_Coding_Practice.A7_A8_Remove_duplicates_in_String_and_Array">
         <methods>
-          <include name="readexceldata"/>
+          <include name="Arraylist"/>
         </methods>
-      </class> <!-- Coding_Practice.Java_Coding_Practice.Read_Excel_Data -->
+      </class> <!-- Coding_Practice.Java_Coding_Practice.A7_A8_Remove_duplicates_in_String_and_Array -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

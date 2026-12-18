@@ -1,5 +1,7 @@
 package Coding_Practice.Java_Coding_Practice;
 
+import org.testng.annotations.Test;
+
 public class E46_ToggleCase_ConvertStringchar_UppertoLower {
 
 	public static void main(String[] args) {
@@ -45,6 +47,36 @@ public class E46_ToggleCase_ConvertStringchar_UppertoLower {
 		
 		
 		
+	}
+	
+	@Test
+	public static void otherway() {
+
+		//Floyed /Number right angle Triangle
+		
+		String input = "Hello World";
+		
+		char[] arr = input.toCharArray();
+		
+		for(char ch: arr)
+		{
+			
+			if(Character.isUpperCase(ch))
+			{
+				char a = Character.toLowerCase(ch);
+				System.out.print(a);
+			}
+			else if (Character.isLowerCase(ch))
+			{
+				char b = Character.toUpperCase(ch);
+				System.out.print(b);
+			}
+			else {
+				System.out.print(" ");
+			}
+			
+			
+		}
 	}
 
 }

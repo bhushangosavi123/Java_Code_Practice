@@ -1,6 +1,6 @@
 package Coding_Practice.Java_Coding_Practice;
 
-
+import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedHashSet;
 
@@ -24,9 +24,9 @@ public class A7_A8_Remove_duplicates_in_String_and_Array {
 		StringBuilder result = new StringBuilder();
 		for (char ab : set) {
 			result.append(ab);
-			
+
 			// Or Just Use
-			//System.out.print(ab);
+			//.out.print(ab);
 		}
 
 		System.out.println(result); // progamin
@@ -48,6 +48,21 @@ public class A7_A8_Remove_duplicates_in_String_and_Array {
 
 		System.out.println(Set);
 
+	}
+
+	@Test
+	public void Arraylist() {
+		int[] arr = { 1, 2, 3, 2, 4, 1, 5 };
+
+		ArrayList<Integer> uniqueList = new ArrayList<>();
+
+		for (int num : arr) {
+			if (!uniqueList.contains(num)) {
+				uniqueList.add(num);
+			}
+		}
+
+		System.out.println(uniqueList);
 	}
 
 }
